@@ -16,7 +16,8 @@ window.UCPP_CONFIG = Object.freeze({
   ENVIRONMENT: 'production',
 
   API_URL:
-    'https://script.google.com/macros/s/AKfycbzP1iAr9ZGpbkTefWnmy6s8cQ81at4bCSMnhDdp23Gjlo9cLbQwrtFTH4ierh6S6GAb/exec',
+    'https://script.google.com/macros/s/AKfycbzQlJ2eXOMjzQnxchg8v_pirjd7dtlBY8EmS2HveeTTwT6yCXRViK7yZAwfSa60Zpf6/exec',
+  
 
   API_TIMEOUT: 30000,
 
